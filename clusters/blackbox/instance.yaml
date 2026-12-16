@@ -22,4 +22,4 @@ spec:
     kind: GitRepository
     url: "https://github.com/linuxfight/infra-clusters"
     ref: "refs/heads/main"
-    path: "clusters/blackbox"
+    path: "blackbox"
